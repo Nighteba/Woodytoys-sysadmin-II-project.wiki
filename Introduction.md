@@ -4,6 +4,6 @@ WoodyToys (WT), entreprise de fabrication de jouet en bois, dispose d'une usine 
 
 Un Entreprise Ressource Planning interne est aussi à disposition, disponible en local seulement.
 
-Le client souhaite remplacer son infrastructure vieillissante en la délocalisant chez un consultant informatique pour concevoir et valider le projet.
+Le client souhaite remplacer son ancienne infrastructure en la délocalisant chez un consultant informatique pour concevoir et valider le projet.
 
 Ces services seront implémentés via la plateforme Docker.
