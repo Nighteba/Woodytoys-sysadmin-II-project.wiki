@@ -1,1 +1,1 @@
-A l'aide de Postfix,
+A l'aide de PostfixAdmin,
